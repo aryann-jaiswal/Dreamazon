@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dreamazon</title>
+  <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Inter:wght@300;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">🌙 Dreamazon</div>
+    <input type="text" placeholder="Search Aryan's dreams....." class="search-bar">
+    <div class="cart">
+      🛒 Cart: <span id="cart-count">0</span>
+      💵 Total: <span id="total-bill"> 0 </span>
+    </div>
+  </header>
+
+  <main>
+    <div class="product-grid">
+
+      <div class="product-card">
+        <div class="product-image">💻</div>
+        <h3> FAANG </h3>
+        <p> Work in a Big Tech 🤑</p>
+        <div class="price">150000 DC</div>
+        <button onclick="addToCart(150000)">Add to Cart</button>
+        <button onclick="removeFromCart(150000)">Remove from Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">🍗</div>
+        <h3>Maccas 100pc Nuggets</h3>
+        <p>Eat free 100 chicken nuggets without guilt 😋</p>
+        <div class="price">100 DC</div>
+        <button onclick="addToCart(100)">Add to Cart</button>
+        <button onclick="removeFromCart(100)">Remove from Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">🎓</div>
+        <h3>Study in Australia</h3>
+        <span> ACHIEVED ✅</span>
+        <p>Study at UNSW Sydney!! </p>
+        <div class="price">150000 DC</div>
+        <button onclick="alreadyBought()">Add to Cart</button>
+        <button onclick="alreadyBought()">Remove from Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">🛫</div>
+        <h3>Fly to Italy </h3>
+        <p>Spend holidays in Italy 💤</p>
+        <div class="price">5000 DC</div>
+        <button onclick="addToCart(5000)">Add to Cart</button>
+        <button onclick="removeFromCart(5000)">Remove from Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">⚽</div>
+        <h3>Play for Real Madrid</h3>
+        <p>Play for my favourite club (and the biggest 😜)</p>
+        <div class="price">1200 DC</div>
+        <button onclick="addToCart(1200)">Add to Cart</button>
+        <button onclick="removeFromCart(1200)">Remove from Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">😴</div>
+        <h3>Unlimited Sleep</h3>
+        <p>Nap anytime, anywhere. Dream metabolism active!</p>
+        <div class="price">60 DC</div>
+        <button onclick="addToCart(60)">Add to Cart</button>
+        <button onclick="removeFromCart(60)">Remove from Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image"> 🏎️ </div>
+        <h3> Lamborghini</h3>
+        <p> Buy a sports car and go fast & furious!</p>
+        <div class="price">2000000 DC</div>
+        <button onclick="addToCart(2000000)">Add to Cart</button>
+        <button onclick="removeFromCart(2000000)">Remove from Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image"> 💁‍♀️ </div>
+        <h3> wife </h3>
+        <p> Have a loving and caring wife (priceless dream)</p>
+        <div class="price">9000000000 DC</div>
+        <button onclick="addToCart(9000000000)">Add to Cart</button>
+        <button onclick="removeFromCart(9000000000)">Remove from Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image"> 📚 </div>
+        <h3> No exam stress </h3>
+        <p> Live stress free for exams during whole uni life</p>
+        <div class="price">1000000 DC</div>
+        <button onclick="addToCart(1000000)">Add to Cart</button>
+        <button onclick="removeFromCart(1000000)">Remove from Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image"> 💪 </div>
+        <h3> Going Big </h3>
+        <p> Perfect 6 pack abs and big biceps without being consistent in gym</p>
+        <div class="price">30000 DC</div>
+        <button onclick="addToCart(30000)">Add to Cart</button>
+        <button onclick="removeFromCart(30000)">Remove from Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image"> ✈️ </div>
+        <h3> Sky Diving </h3>
+        <p> Do sky diving without sweating 😰</p>
+        <div class="price">60000 DC</div>
+        <button onclick="addToCart(60000)">Add to Cart</button>
+        <button onclick="removeFromCart(60000)">Remove from Cart</button>
+      </div>
+
+    </div>
+
+    <div class="checkout">
+      <button onclick="checkout()">Checkout</button>
+    </div>
+  </main>
+
+<script>
+let cartCount = 0;
+let totalPrice = 0;
+function addToCart(price) {
+  cartCount++;
+  totalPrice += price
+  document.getElementById('cart-count').innerText = cartCount;
+  document.getElementById('total-bill').innerText = totalPrice;
+}
+
+function removeFromCart(price) {
+    if (cartCount > 0 && totalPrice - price >= 0) {
+        cartCount--;
+        totalPrice -= price
+    }
+    document.getElementById('cart-count').innerText = cartCount;
+    document.getElementById('total-bill').innerText = totalPrice;
+}
+
+function checkout() {
+  alert("Oops! Dreams cannot be bought 😜");
+}
+
+function alreadyBought() {
+    alert("Oops! You have already bought this dream 😄")
+}
+</script>
+
+</body>
+</html>
